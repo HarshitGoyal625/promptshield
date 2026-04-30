@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+venv/
+env/
+
+model/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+.cache/
+.huggingface/
+
+.DS_Store
+.vscode/

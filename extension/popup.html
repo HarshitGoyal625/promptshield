@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: Inter, Arial;
+      width: 320px;
+      padding: 12px;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    #history {
+      margin-top: 10px;
+      max-height: 350px;
+      overflow-y: auto;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 10px;
+      border-radius: 10px;
+      margin-bottom: 8px;
+      font-size: 12px;
+    }
+
+    .low { border-left: 4px solid #22c55e; }
+    .moderate { border-left: 4px solid #f59e0b; }
+    .high { border-left: 4px solid #ef4444; }
+
+    small {
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<h2>PromptShield</h2>
+<div id="status">Loading...</div>
+
+<button id="clear">Clear History</button>
+
+<div id="history"></div>
+
+<script src="popup.js"></script>
+</body>
+</html>
