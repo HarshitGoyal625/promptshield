@@ -9,6 +9,7 @@ model/
 *.pt
 *.pth
 *.safetensors
+!model/trainmodel.py
 
 .cache/
 .huggingface/
