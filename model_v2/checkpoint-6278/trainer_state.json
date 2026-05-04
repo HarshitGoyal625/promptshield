@@ -450,9 +450,9 @@
       "eval_loss": 0.01690940372645855,
       "eval_precision": 0.9969600845889506,
       "eval_recall": 0.9964332892998679,
-      "eval_runtime": 333.6042,
-      "eval_samples_per_second": 37.637,
-      "eval_steps_per_second": 4.706,
+      "eval_runtime": 247.4434,
+      "eval_samples_per_second": 50.743,
+      "eval_steps_per_second": 6.345,
       "step": 6278
     }
   ],
